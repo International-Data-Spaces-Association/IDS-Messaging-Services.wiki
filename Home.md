@@ -1,3 +1,5 @@
+![IDS-Messaging-Services Logo](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/blob/development/ids-messaging-services-b140.PNG)
+
 **Welcome to the IDS-Messaging-Services Wiki!**
 
 * [1. Getting Started](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/wiki/1.-Getting-Started): Get an example setup running, without considering a more complex use case.
