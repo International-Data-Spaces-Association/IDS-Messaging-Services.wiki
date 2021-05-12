@@ -1,6 +1,5 @@
 **Welcome to the IDS-Messaging-Services Wiki!**
 
-## Contents
 * [1. Getting Started](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/wiki/1.-Getting-Started): Get an example setup running, without considering a more complex use case.
 * [2. Module: Core](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/wiki/2.-Module:-Core): A quick overview of the most important module.
 * [3. Module: Messaging](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/wiki/3.-Module:-Messaging): Overview of the functionalities for sending and receiving IDS-Messages.
