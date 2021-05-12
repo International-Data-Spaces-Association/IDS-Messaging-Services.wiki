@@ -1,11 +1,9 @@
 <p align="center">
 <img src="https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/blob/development/ids-messaging-services-b140.PNG">
-<br>
-<strong>- Welcome to the IDS-Messaging-Services Wiki! -</strong>
 </p>
 
 
-## Content
+## Welcome!
 
 * [1. Getting Started](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/wiki/1.-Getting-Started): Get an example setup running, without considering a more complex use case.
 * [2. Module: Core](https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/wiki/2.-Module:-Core): A quick overview of the most important module.
