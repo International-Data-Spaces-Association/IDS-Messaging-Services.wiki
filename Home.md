@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://github.com/International-Data-Spaces-Association/IDS-Messaging-Services/blob/development/ids-messaging-services-b140.PNG">
 <br>
-<strong>Welcome to the IDS-Messaging-Services Wiki!</strong>
+<strong>- Welcome to the IDS-Messaging-Services Wiki! -</strong>
 </p>
 
 
